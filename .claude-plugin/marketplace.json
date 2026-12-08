@@ -1,0 +1,8 @@
+{
+  "name": "janim-local",
+  "owner": { "name": "janim" },
+  "metadata": { "description": "janim: reference video to R6 animation." },
+  "plugins": [
+    { "name": "janim", "source": "./", "description": "Reference video to R6 animation in Blender." }
+  ]
+}

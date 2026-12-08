@@ -1,0 +1,7 @@
+{
+  "name": "janim",
+  "version": "1.0.0",
+  "author": { "name": "janim" },
+  "description": "Turn a reference video of the colour-faced R6 dummy into a keyed Blender animation: pose sheet, frame-by-frame fit, shake removal, render and an off-by-frame comparison.",
+  "keywords": ["roblox", "r6", "animation", "blender", "reference", "video"]
+}
